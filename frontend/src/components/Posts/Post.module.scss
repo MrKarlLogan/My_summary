@@ -1,0 +1,110 @@
+@import url("https://fonts.googleapis.com/css2?family=Underdog&display=swap");
+
+.container {
+  inline-size: 100%;
+  block-size: 100%;
+  color: black;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 1rem;
+  background-color: white;
+  padding: 1rem;
+  font-family: "Underdog", system-ui;
+  background: linear-gradient(45deg, #9890e3, #b1f4cf);
+  color: white;
+  text-shadow: 0 0 5px black;
+
+  h1 {
+    inline-size: 100%;
+    text-align: left;
+  }
+
+  .posts {
+    inline-size: 100%;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding: 1rem;
+    gap: 1rem;
+    overflow: hidden;
+    overflow-y: auto;
+    flex: 1;
+    border-block: 1px solid white;
+
+    &::-webkit-scrollbar {
+      background-color: transparent;
+    }
+
+    &::-webkit-scrollbar-thumb {
+      cursor: pointer;
+      background: linear-gradient(
+        0deg,
+        transparent,
+        rgb(147, 126, 167),
+        transparent
+      );
+    }
+
+    h2 {
+      font-size: 1rem;
+      color: gold;
+    }
+
+    &__item {
+      inline-size: 100%;
+      padding: 1rem;
+      background: linear-gradient(
+        90deg,
+        transparent,
+        rgb(147, 126, 167),
+        transparent
+      );
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: start;
+      gap: 0.5rem;
+
+      .description {
+        inline-size: 100%;
+      }
+
+      .dateAndBtn {
+        inline-size: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+
+        .date {
+          inline-size: 100%;
+          text-align: right;
+        }
+
+        .deleteButton {
+          font-family: "Underdog", system-ui;
+          margin-left: auto;
+          padding: 1rem;
+          border: none;
+          border-radius: 1rem;
+          background-color: white;
+          transition: 0.3s;
+          text-wrap: nowrap;
+          cursor: pointer;
+
+          &:hover {
+            background-color: beige;
+          }
+
+          &:active {
+            transform: scale(0.95);
+          }
+        }
+      }
+    }
+  }
+}

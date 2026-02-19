@@ -1,0 +1,16 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  inline-size: 100%;
+  block-size: 100dvh;
+  background-color: black;
+  display: flex;
+}
+
+#root {
+  flex: 1;
+}

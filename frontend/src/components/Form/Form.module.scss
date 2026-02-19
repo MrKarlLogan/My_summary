@@ -1,0 +1,73 @@
+.formContainer {
+  inline-size: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  min-block-size: 10%;
+
+  .form {
+    inline-size: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+
+    .labelPost {
+      inline-size: 100%;
+    }
+
+    input {
+      font-family: "Underdog", system-ui;
+      padding: 1rem;
+      border: none;
+      border-radius: 1rem;
+
+      &[name="post"] {
+        inline-size: 100%;
+      }
+
+      &:focus {
+        outline: none;
+      }
+    }
+
+    .formButton {
+      font-family: "Underdog", system-ui;
+      padding: 1rem;
+      border: none;
+      border-radius: 1rem;
+      background-color: white;
+      transition: 0.3s;
+      text-wrap: nowrap;
+      cursor: pointer;
+
+      &:hover {
+        background-color: beige;
+      }
+
+      &:active {
+        transform: scale(0.95);
+      }
+    }
+  }
+
+  .createButton {
+    font-family: "Underdog", system-ui;
+    padding: 1rem;
+    border: none;
+    border-radius: 1rem;
+    background-color: white;
+    margin-left: auto;
+    transition: 0.3s;
+    cursor: pointer;
+
+    &:hover {
+      background-color: beige;
+    }
+
+    &:active {
+      transform: scale(0.95);
+    }
+  }
+}
